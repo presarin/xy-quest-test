@@ -22,7 +22,7 @@ html,body{margin:0;height:100%;background:#fff6fb;color:#3b2a4a;font-family:"Not
 /* หน้าเกมของครูลูกโซ่ (ค21201 · โรงเรียนสุรวิวัฒน์) บน GitHub Pages
  * ดึงหน้าเกมจากเว็บแอป Apps Script แล้วแสดงในกรอบเต็มจอ โดยไม่ใช้บัญชี Google ของเครื่อง
  * (บัญชีเด็กอายุต่ำกว่า 13 ปีเปิด script.google.com ตรง ๆ ไม่ได้) · ข้อมูลทั้งหมดยังอยู่ในชีตของครูเหมือนเดิม */
-var EXEC = ''; // Add the separate TEST Apps Script web app URL here.
+var EXEC = 'https://script.google.com/macros/s/AKfycbwRJaKSDpSNYpDG-8DNoZe1ULA0JuAewQDjWJo_6IZmDXnEAGJjBJQSYujERLYuSqhqqA/exec'; // Isolated TEST Apps Script backend.
 /* แทน google.script.run ในหน้าเกม: ส่งไปที่ doPost (credentials: omit = ไม่ส่งคุกกี้บัญชี Google) */
 var SHIM = '<script>(function(){var EXEC=' + JSON.stringify(EXEC) + ';' +
   'function call(f,a,ok,bad,u){fetch(EXEC,{method:"POST",body:JSON.stringify({f:f,a:a}),credentials:"omit",redirect:"follow"})' +
