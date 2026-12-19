@@ -203,6 +203,56 @@ body:has(#raceH) #race li{padding:8px!important;gap:6px!important}
 #s-rank .hofNote{font-size:12px!important;color:#615773!important;line-height:1.55!important}
 @media(max-width:480px){#s-rank .hofStage{padding:14px!important}#s-rank .hofPodium{gap:6px!important}#s-rank .hofPod{min-width:0!important}#s-rank .hofStageTop{font-size:13px!important}#s-rank .hofMine{padding:10px!important}}
 @media(prefers-reduced-motion:reduce){body:has(#raceH) #race .fill{transition:none!important}body:has(#raceH) #fx{display:none!important}}
+
+/* Companion studio — original plush/chibi styling, keeps all existing item layers */
+.wSprite .wHead{transform:rotate(-2deg) scale(1.13,1.09)!important;transform-origin:50% 100%!important;border-radius:49% 49% 46% 46%!important;box-shadow:inset 4px 5px 9px #fff9,inset -5px -9px 13px #55334f2b,0 5px 8px #1b152c45!important}
+.wSprite:not(.pet-robot) .wEye{top:41px!important;width:23px!important;height:29px!important;background:radial-gradient(circle at 47% 67%,#9571a8 0 9%,#594064 17%,#292039 49%,#171423 82%)!important;border:1px solid #392847!important;box-shadow:inset 0 2px 2px #0906199c,0 1px 1px #fff9!important;border-radius:52% 52% 49% 49%!important}
+.wSprite:not(.pet-robot) .eye1{left:25px!important}.wSprite:not(.pet-robot) .eye2{right:25px!important;left:auto!important}
+.wSprite:not(.pet-robot) .wEye:after{top:4px!important;left:4px!important;width:8px!important;height:10px!important;background:#fff!important;border-radius:50%!important;box-shadow:0 0 3px #fff9!important}
+.wSprite:not(.pet-robot) .wEye:before{right:4px!important;bottom:4px!important;width:5px!important;height:5px!important;background:#edd5ffb0!important;border-radius:50%!important}
+.wSprite:not(.pet-robot) .wCheek{top:74px!important;width:24px!important;height:13px!important;opacity:.92!important;background:radial-gradient(ellipse,#ff9eb2b8,#ffb8c167 45%,transparent 72%)!important;filter:none!important}
+.wSprite:not(.pet-robot) .cheek1{left:10px!important}.wSprite:not(.pet-robot) .cheek2{right:10px!important;left:auto!important}
+.wSprite .wBody{border-radius:43% 43% 43% 43%!important;box-shadow:inset 0 4px 7px #fff8,inset -6px -7px 12px #17102f38,0 5px 8px #23153955!important}
+.wSprite .wLeg{width:36px!important;height:30px!important;bottom:13px!important;border-radius:50% 50% 42% 42%!important}
+.wSprite .wArm:after{height:24px!important;box-shadow:inset 0 2px 4px #fff8,0 2px 3px #31204444!important}
+.wSprite.pet-fox{--fur:#e99a58;--light:#fff3dd;--dark:#95532e}
+.wSprite.pet-fox .wEar{height:53px!important;width:41px!important;top:-16px!important;border-radius:10px 60% 24% 37%!important;clip-path:polygon(50% 0,63% 7%,86% 38%,100% 82%,81% 100%,18% 100%,0 84%,14% 36%,38% 8%)}
+.wSprite.pet-fox .wEar:after{inset:13px 8px 5px!important;border-radius:45% 50% 30% 30%!important;clip-path:polygon(50% 0,100% 87%,79% 100%,20% 100%,0 87%)}
+.wSprite.pet-fox .wFace{clip-path:polygon(0 24%,16% 12%,34% 17%,50% 32%,66% 17%,84% 12%,100% 24%,97% 65%,85% 88%,65% 100%,35% 100%,15% 88%,3% 65%)!important;height:64px!important;bottom:3px!important;background:radial-gradient(ellipse at 50% 28%,#fffef6,#ffe6c9 78%,#eec7a5)!important}
+.wSprite.pet-fox .wNose,.wSprite.pet-cat .wNose{left:53px!important;top:74px!important;width:13px!important;height:8px!important;background:radial-gradient(ellipse at 40% 22%,#a87886,#6a3f54 40%,#392333 90%)!important}
+.wSprite.pet-fox .wNose:after,.wSprite.pet-cat .wNose:after{content:'';left:1px!important;top:7px!important;width:11px!important;height:6px!important;border-bottom:2px solid #805264!important;border-radius:0 0 55% 55%!important}
+.wSprite.pet-cat{--fur:#f3ca90;--light:#ffefd8;--dark:#a8784a}
+.wSprite.pet-cat .wEar{width:47px!important;height:46px!important;top:-15px!important;border-radius:14px 55% 28% 24%!important;clip-path:polygon(23% 0,35% 3%,100% 79%,85% 100%,16% 100%,0 77%,9% 15%)}
+.wSprite.pet-cat .ear2{clip-path:polygon(77% 0,65% 3%,0 79%,15% 100%,84% 100%,100% 77%,91% 15%)}
+.wSprite.pet-cat .wEar:after{inset:9px 8px 5px!important;border-radius:38% 43% 30% 30%!important;background:radial-gradient(ellipse,#ffdfd4,#e7a2ab 80%)!important}
+.wSprite.pet-cat .wFace{height:57px!important;bottom:4px!important;background:radial-gradient(ellipse at 45% 28%,#fffdf6,#fff0da 62%,#eed1ac)!important}
+.wSprite.pet-cat .wCheek:after{opacity:.78!important}
+.wSprite.pet-owl{--fur:#bb99e4;--light:#fff0ff;--dark:#7960a5}
+.wSprite.pet-owl .wEar{width:30px!important;height:34px!important;top:-8px!important;border-radius:11% 80% 38% 30%!important}
+.wSprite.pet-owl .wFace{top:18px!important;height:83px!important;left:5px!important;right:5px!important;border-radius:48% 48% 46% 46%!important;background:radial-gradient(circle at 28% 35%,#fff 0 27%,transparent 28%),radial-gradient(circle at 72% 35%,#fff 0 27%,transparent 28%),radial-gradient(ellipse at 49% 55%,#f9f0ff,#e9d9ff 72%,#c8b2e9 97%)!important}
+.wSprite.pet-owl .wEye{top:34px!important;width:29px!important;height:32px!important;border:2px solid #fff9ff!important;box-shadow:0 0 0 2px #a489c34c,0 2px 3px #785aaf55!important}
+.wSprite.pet-owl .eye1{left:21px!important}.wSprite.pet-owl .eye2{right:21px!important;left:auto!important}
+.wSprite.pet-owl .wNose{top:69px!important;left:53px!important;width:14px!important;height:13px!important;background:linear-gradient(135deg,#ffe399,#e4a65c 60%,#b97a36)!important;border-radius:40% 40% 70% 70%!important;clip-path:polygon(0 0,100% 0,50% 100%)!important}
+.wSprite.pet-robot .wHead{border-radius:34px!important;background:linear-gradient(135deg,#f2ffff,#a6e1e8 36%,#73c5cf 69%,#4c8ca9)!important;box-shadow:inset 5px 4px 9px #fff9,inset -5px -5px 8px #38617d50,0 5px 8px #10142d55!important}
+.wSprite.pet-robot .wFace{top:18px!important;height:69px!important;border-radius:23px!important;background:radial-gradient(ellipse at 34% 7%,#42647d,#192e4a 65%,#22314e)!important}
+.wSprite.pet-robot .wEye{top:38px!important;width:22px!important;height:26px!important;border-radius:47%!important;background:radial-gradient(ellipse at 35% 30%,#f5fff8,#a1ffe6 48%,#62daca 90%)!important;box-shadow:0 0 8px #8cfce7a0!important}
+.wSprite.pet-robot .eye1{left:25px!important}.wSprite.pet-robot .eye2{right:25px!important;left:auto!important}
+.wSprite.pet-robot .wNose{top:66px!important;width:19px!important;left:51px!important;height:9px!important;background:transparent!important;border-radius:0 0 50% 50%!important;border-bottom:3px solid #a4ffe8!important;box-shadow:none!important}
+.wSprite.pet-robot .wNose:before{content:'';position:absolute;left:-20px;top:-2px;width:11px;height:5px;border-radius:50%;background:#ffb5cc;box-shadow:48px 0 #ffb5cc;opacity:.9}
+.wSprite.accessory-glasses .wAcc{left:42px!important;width:85px!important;top:55px!important}
+/* Wardrobe preview and selection cards */
+#wardrobeBody .wPreview{min-height:385px!important;padding:26px 16px 18px!important;background:radial-gradient(ellipse at 48% 32%,#af9cf8a0,transparent 57%),radial-gradient(ellipse at 74% 68%,#5dcbd338,transparent 57%),linear-gradient(145deg,#29234c,#51447f 62%,#303553)!important;border:1px solid #9b84c9!important;border-radius:23px 23px 0 0!important}
+#wardrobeBody .wPreview .wSprite{margin:22px 0 27px!important;transform:scale(1.2)!important;transform-origin:50% 60%!important;filter:drop-shadow(3px 8px 6px #1a143e45)!important}
+#wardrobeBody .wPlatform{bottom:86px!important;height:53px!important;width:min(73%,285px)!important;background:radial-gradient(ellipse at 50% 25%,#f0dbff,#b2a0eb 48%,#8a79cf 76%,#6b5ea8)!important;box-shadow:0 9px 0 -1px #574881,0 12px 0 -1px #b9a5e5,0 16px 22px #120e3555!important}
+#wardrobeBody .wPreviewLabel{margin-top:20px!important;gap:3px!important;text-shadow:0 2px 4px #24174677!important;z-index:1!important}
+#wardrobeBody .wPreviewLabel b{color:#fff5d8!important;font-size:19px!important;line-height:1.3!important}
+#wardrobeBody .wPreviewLabel span{font-size:12px!important;color:#f6ecff!important;line-height:1.4!important}
+#wardrobeBody .wChoice[data-kind=character]{min-height:110px!important;padding:10px 6px!important;border-color:#dfd6ed!important;background:linear-gradient(155deg,#fff,#f6f0fc)!important}
+#wardrobeBody .wChoice[data-kind=character] .wChoiceIcon{width:45px!important;height:45px!important;border-radius:15px!important;font-size:28px!important;background:#ede6fb;box-shadow:inset 0 1px 2px #fff,0 3px 6px #36244c16}
+#wardrobeBody .wChoice[data-val=fox] .wChoiceIcon{background:#ffecd9}#wardrobeBody .wChoice[data-val=cat] .wChoiceIcon{background:#fff0c8}#wardrobeBody .wChoice[data-val=owl] .wChoiceIcon{background:#eadcff}#wardrobeBody .wChoice[data-val=robot] .wChoiceIcon{background:#d9f5f3}
+#wardrobeBody .wChoice[data-kind=character].selected{background:linear-gradient(145deg,#fff9e9,#f3eafa)!important;border:2px solid #9d75d7!important;box-shadow:0 3px 0 #cbb5e9!important}
+@media(max-width:480px){#wardrobeBody .wChoice[data-kind=character]{min-height:104px!important;padding:7px 3px!important}#wardrobeBody .wChoice[data-kind=character] .wChoiceIcon{width:38px!important;height:38px!important;font-size:25px!important}}
+@media(prefers-reduced-motion:reduce){.wSprite .wEye,.wSprite .wGem{animation:none!important}}
 </style>
 `;
 function show(o) {
