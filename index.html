@@ -113,6 +113,8 @@ body:has(#s-name:not(.hidden)){background:radial-gradient(ellipse at 20% 10%,#c9
 #mapBody .stage:disabled small{color:#625b70!important}
 #mapBody .stage.cap{grid-column:1/-1!important}
 @media(max-width:460px){#mapBody .stage-grid{grid-template-columns:1fr!important;gap:11px!important;padding:10px!important}#mapBody .stage{min-height:98px!important}}
+#mapBody .stage::before{transform:none!important;right:auto!important}
+#mapBody .stage:disabled b,#mapBody .stage:disabled small{opacity:1!important}
 /* Live race: high contrast presentation for projection */
 body:has(#raceH){background:#0e1428!important;color:#eef2ff!important;color-scheme:dark}
 body:has(#raceH) .wrap{max-width:1500px!important;padding:clamp(12px,2vw,28px)!important;gap:14px!important}
